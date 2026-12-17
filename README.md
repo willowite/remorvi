@@ -37,7 +37,10 @@ Platforms cut the reach of AI content. remorvi gets your posts their views back
 ## How it works
 
 <div align="center">
-<img src="assets/gh-privacy-flow.jpg" width="760" alt="Your file goes through the remorvi ring and comes back clean" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/gh-privacy-flow-dark.jpg">
+  <img src="assets/gh-privacy-flow.jpg" width="760" alt="Your file goes through the remorvi ring and comes back clean" />
+</picture>
 </div>
 
 1. **Pick a phone.** One photo from your phone or a ready-made profile, and all your content looks shot on it
@@ -66,7 +69,10 @@ Platforms cut the reach of AI content. remorvi gets your posts their views back
 ## What platforms find in your file
 
 <div align="center">
-<img src="assets/gh-detect-clean.jpg" width="760" alt="Before and after: the AI label falls off, the photo itself stays the same" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/gh-detect-clean-dark.jpg">
+  <img src="assets/gh-detect-clean.jpg" width="760" alt="Before and after: the AI label falls off, the photo itself stays the same" />
+</picture>
 </div>
 
 <details>

@@ -37,7 +37,10 @@
 ## Как это работает
 
 <div align="center">
-<img src="assets/gh-privacy-flow.jpg" width="760" alt="Файл проходит через кольцо remorvi и возвращается чистым" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/gh-privacy-flow-dark.jpg">
+  <img src="assets/gh-privacy-flow.jpg" width="760" alt="Файл проходит через кольцо remorvi и возвращается чистым" />
+</picture>
 </div>
 
 1. **Выбери телефон.** Один снимок с твоего телефона или готовый профиль – и весь контент выглядит снятым на него
@@ -66,7 +69,10 @@
 ## Что соцсети находят в файле
 
 <div align="center">
-<img src="assets/gh-detect-clean.jpg" width="760" alt="До и после: метка AI слетает, сама фотография не меняется" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/gh-detect-clean-dark.jpg">
+  <img src="assets/gh-detect-clean.jpg" width="760" alt="До и после: метка AI слетает, сама фотография не меняется" />
+</picture>
 </div>
 
 <details>
