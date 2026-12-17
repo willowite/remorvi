@@ -8,7 +8,7 @@
 
 Соцсети режут охваты ИИ-контенту. remorvi возвращает твоим постам просмотры
 
-<a href="https://t.me/remorvibot?start=site_github_ru"><img src="assets/remorvi-loop.webp" width="720" alt="ИИ-фото проходит через кольцо remorvi, теряет метку AI и выходит в ленту с 41,1 тыс. лайков" /></a>
+<a href="https://t.me/remorvibot?start=site_github_ru"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/remorvi-loop-dark.webp"><img src="assets/remorvi-loop.webp" width="720" alt="ИИ-фото проходит через кольцо remorvi, теряет метку AI и выходит в ленту с 41,1 тыс. лайков" /></picture></a>
 
 <sub>Убирает метку «Создано ИИ» и чистит метаданные ИИ-фото и видео. remorvi удаляет C2PA / Content Credentials, EXIF, IPTC и XMP и ставит данные реальной камеры телефона до публикации в Instagram, TikTok или YouTube</sub>
 
@@ -25,11 +25,11 @@
 ## Коротко в слайдах
 
 <div align="center">
-<a href="assets/slides/ru/slide-01.jpg"><img src="assets/slides/ru/slide-01.jpg" width="19%" alt="Фото уже всё рассказывает: камера, время, локация" /></a>
-<a href="assets/slides/ru/slide-02.jpg"><img src="assets/slides/ru/slide-02.jpg" width="19%" alt="Данные камеры на твоём файле" /></a>
-<a href="assets/slides/ru/slide-03.jpg"><img src="assets/slides/ru/slide-03.jpg" width="19%" alt="Метка ушла, охват ожил" /></a>
-<a href="assets/slides/ru/slide-04.jpg"><img src="assets/slides/ru/slide-04.jpg" width="19%" alt="Профиль камеры за минуту" /></a>
-<a href="assets/slides/ru/slide-05.jpg"><img src="assets/slides/ru/slide-05.jpg" width="19%" alt="Ray-Ban Meta уже в профилях" /></a>
+<a href="assets/slides/ru/slide-01.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slides/ru/slide-01-dark.jpg"><img src="assets/slides/ru/slide-01.jpg" width="19%" alt="Фото уже всё рассказывает: камера, время, локация" /></picture></a>
+<a href="assets/slides/ru/slide-02.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slides/ru/slide-02-dark.jpg"><img src="assets/slides/ru/slide-02.jpg" width="19%" alt="Данные камеры на твоём файле" /></picture></a>
+<a href="assets/slides/ru/slide-03.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slides/ru/slide-03-dark.jpg"><img src="assets/slides/ru/slide-03.jpg" width="19%" alt="Метка ушла, охват ожил" /></picture></a>
+<a href="assets/slides/ru/slide-04.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slides/ru/slide-04-dark.jpg"><img src="assets/slides/ru/slide-04.jpg" width="19%" alt="Профиль камеры за минуту" /></picture></a>
+<a href="assets/slides/ru/slide-05.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slides/ru/slide-05-dark.jpg"><img src="assets/slides/ru/slide-05.jpg" width="19%" alt="Ray-Ban Meta уже в профилях" /></picture></a>
 </div>
 
 <div align="center"><sub>Нажми на слайд, чтобы открыть его целиком</sub></div>
@@ -99,12 +99,12 @@
 
 Соцсети режут охваты контенту из нейросети и вешают AI-лейбл. remorvi делает так, чтобы твои фото и видео выглядели снятыми на телефон и собирали просмотры
 
-| | |
-|---|---|
-| **Охваты на месте** | пост из нейросети показывают так же широко, как снятый на телефон |
-| **Просмотры не падают** | лента не прячет твои ролики и не режет показы |
-| **Выход из тени** | новые посты снова уходят в рекомендации |
-| **Гарантия качества** | файл не пережимается, фото и видео остаются в исходном качестве, по несколько за раз |
+<table>
+<tr><td><b>Охваты на месте</b></td><td>пост из нейросети показывают так же широко, как снятый на телефон</td></tr>
+<tr><td><b>Просмотры не падают</b></td><td>лента не прячет твои ролики и не режет показы</td></tr>
+<tr><td><b>Выход из тени</b></td><td>новые посты снова уходят в рекомендации</td></tr>
+<tr><td><b>Гарантия качества</b></td><td>файл не пережимается, фото и видео остаются в исходном качестве, по несколько за раз</td></tr>
+</table>
 
 **Твои файлы остаются твоими.** remorvi получает файл, только когда ты сам его загрузишь
 
@@ -112,13 +112,13 @@
 <summary><b>Что внутри</b></summary>
 <br>
 
-| | |
-|---|---|
-| **Данные реальной камеры** | модель телефона и 200+ параметров с твоего устройства или из 30+ профилей – iPhone, Samsung, Ray-Ban Meta |
-| **Ни следа нейросети** | ИИ-метки и подозрительные метаданные убраны |
-| **Фото и видео** | в исходном качестве, без пережатия |
-| **Любая локация и время** | контент будто снят там, где захочешь |
-| **Альбомы за раз** | отправь альбом и забери всю пачку одним ZIP |
+<table>
+<tr><td><b>Данные реальной камеры</b></td><td>модель телефона и 200+ параметров с твоего устройства или из 30+ профилей – iPhone, Samsung, Ray-Ban Meta</td></tr>
+<tr><td><b>Ни следа нейросети</b></td><td>ИИ-метки и подозрительные метаданные убраны</td></tr>
+<tr><td><b>Фото и видео</b></td><td>в исходном качестве, без пережатия</td></tr>
+<tr><td><b>Любая локация и время</b></td><td>контент будто снят там, где захочешь</td></tr>
+<tr><td><b>Альбомы за раз</b></td><td>отправь альбом и забери всю пачку одним ZIP</td></tr>
+</table>
 
 </details>
 

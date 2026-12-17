@@ -8,7 +8,7 @@
 
 Platforms cut the reach of AI content. remorvi gets your posts their views back
 
-<a href="https://t.me/remorvibot?start=site_github_en"><img src="assets/remorvi-loop.webp" width="720" alt="An AI photo loses its AI label in the remorvi ring and lands in the feed with 41.1K likes" /></a>
+<a href="https://t.me/remorvibot?start=site_github_en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/remorvi-loop-dark.webp"><img src="assets/remorvi-loop.webp" width="720" alt="An AI photo loses its AI label in the remorvi ring and lands in the feed with 41.1K likes" /></picture></a>
 
 <sub>AI label remover and metadata cleaner for AI photos and videos. remorvi removes C2PA / Content Credentials, EXIF, IPTC and XMP markers and applies real phone camera data before you post to Instagram, TikTok or YouTube</sub>
 
@@ -25,11 +25,11 @@ Platforms cut the reach of AI content. remorvi gets your posts their views back
 ## In slides
 
 <div align="center">
-<a href="assets/slides/en/slide-01.jpg"><img src="assets/slides/en/slide-01.jpg" width="19%" alt="Your photo tells on you: camera, time, location" /></a>
-<a href="assets/slides/en/slide-02.jpg"><img src="assets/slides/en/slide-02.jpg" width="19%" alt="Real camera data on your file" /></a>
-<a href="assets/slides/en/slide-03.jpg"><img src="assets/slides/en/slide-03.jpg" width="19%" alt="Label gone, reach is back" /></a>
-<a href="assets/slides/en/slide-04.jpg"><img src="assets/slides/en/slide-04.jpg" width="19%" alt="Camera profile in a minute" /></a>
-<a href="assets/slides/en/slide-05.jpg"><img src="assets/slides/en/slide-05.jpg" width="19%" alt="Ray-Ban Meta is in your presets" /></a>
+<a href="assets/slides/en/slide-01.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slides/en/slide-01-dark.jpg"><img src="assets/slides/en/slide-01.jpg" width="19%" alt="Your photo tells on you: camera, time, location" /></picture></a>
+<a href="assets/slides/en/slide-02.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slides/en/slide-02-dark.jpg"><img src="assets/slides/en/slide-02.jpg" width="19%" alt="Real camera data on your file" /></picture></a>
+<a href="assets/slides/en/slide-03.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slides/en/slide-03-dark.jpg"><img src="assets/slides/en/slide-03.jpg" width="19%" alt="Label gone, reach is back" /></picture></a>
+<a href="assets/slides/en/slide-04.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slides/en/slide-04-dark.jpg"><img src="assets/slides/en/slide-04.jpg" width="19%" alt="Camera profile in a minute" /></picture></a>
+<a href="assets/slides/en/slide-05.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slides/en/slide-05-dark.jpg"><img src="assets/slides/en/slide-05.jpg" width="19%" alt="Ray-Ban Meta is in your presets" /></picture></a>
 </div>
 
 <div align="center"><sub>Tap a slide to open it full size</sub></div>
@@ -99,12 +99,12 @@ Platforms cut the reach of AI content. remorvi gets your posts their views back
 
 Platforms cut the reach of AI content and slap an AI label on it. remorvi makes your photos and videos look shot on a phone, so they pull views
 
-| | |
-|---|---|
-| **Reach stays** | your AI post gets shown as widely as a phone shot |
-| **Views hold up** | the feed stops hiding your reels and cutting your impressions |
-| **Out of the shadows** | new posts land on the For You page again |
-| **Quality guarantee** | no recompression: photos and videos keep their original quality, several at a time |
+<table>
+<tr><td><b>Reach stays</b></td><td>your AI post gets shown as widely as a phone shot</td></tr>
+<tr><td><b>Views hold up</b></td><td>the feed stops hiding your reels and cutting your impressions</td></tr>
+<tr><td><b>Out of the shadows</b></td><td>new posts land on the For You page again</td></tr>
+<tr><td><b>Quality guarantee</b></td><td>no recompression: photos and videos keep their original quality, several at a time</td></tr>
+</table>
 
 **Your files stay yours.** remorvi only gets a file when you upload it yourself
 
@@ -112,13 +112,13 @@ Platforms cut the reach of AI content and slap an AI label on it. remorvi makes 
 <summary><b>What's inside</b></summary>
 <br>
 
-| | |
-|---|---|
-| **Real camera data** | phone model and 200+ parameters from your own device or one of 30+ profiles – iPhone, Samsung, Ray-Ban Meta |
-| **No AI traces** | AI markers and suspicious metadata are gone |
-| **Photo and video** | in original quality, no recompression |
-| **Any place and time** | content reads like it was shot wherever you want |
-| **Albums in one go** | send an album and get the whole batch back as one ZIP |
+<table>
+<tr><td><b>Real camera data</b></td><td>phone model and 200+ parameters from your own device or one of 30+ profiles – iPhone, Samsung, Ray-Ban Meta</td></tr>
+<tr><td><b>No AI traces</b></td><td>AI markers and suspicious metadata are gone</td></tr>
+<tr><td><b>Photo and video</b></td><td>in original quality, no recompression</td></tr>
+<tr><td><b>Any place and time</b></td><td>content reads like it was shot wherever you want</td></tr>
+<tr><td><b>Albums in one go</b></td><td>send an album and get the whole batch back as one ZIP</td></tr>
+</table>
 
 </details>
 
