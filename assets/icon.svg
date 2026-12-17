@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- the Remorvi ring, the same drawing as Ring() in components/tg/icons.tsx: a stroked ellipse, one band width all round.
+       Milk white on a dark browser theme, violet on a light one (owner, 2026-11-22); scaled 1.16 to fill the tab slot.
+       Stroke only, never an extra outline: at 16 px an outline closes the hole -->
+  <style>
+    ellipse { stroke: #f4eee4; }
+    @media (prefers-color-scheme: light) { ellipse { stroke: #7a4fd0; } }
+  </style>
+  <g transform="translate(16 16) scale(1.16) translate(-16 -16)">
+    <ellipse cx="16" cy="16" rx="11" ry="8.5" fill="none" stroke-width="5" transform="rotate(-22 16 16)" />
+  </g>
+</svg>
